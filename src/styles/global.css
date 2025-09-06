@@ -7,7 +7,15 @@ body {
   background-color: #000;
   height: 100%;
   width: 100%;
+  overflow-x: hidden;
 }
+
+html,
+body,
+.sezione-parallax {
+  overflow: hidden;
+}
+
 
 .parallax {
   perspective: 100px;
@@ -15,11 +23,12 @@ body {
   overflow-x: hidden;
   overflow-y: auto;
   position: absolute;
-  top: 10vh;
+  top: 0;
   left: 50%;
   right: 0;
   bottom: 0;
   margin-left: -1500px;
+  
 }
 
 .parallax__layer {
@@ -76,11 +85,8 @@ body {
   transform: translateZ(0px) scale(1);
   filter: grayscale(1) brightness(0) drop-shadow(0px -0.1em 2px forestgreen);
 }
-/*extra-stuff*/
-.prima-sezione {
-  margin-bottom: -10vh;
-}
-:is(.prima-sezione, .sezione-parallax, .terza-sezione) {
+
+:is(.sezione-parallax) {
   width: 100%;
   color: #fff;
   position: relative;
@@ -91,10 +97,5 @@ body {
 }
 .sezione-parallax {
   height: 100vh;
-  margin-top: 10vh;
-  margin-bottom: 10vh;
 }
 
-.terza-sezione {
-  margin-top: -10vh;
-}
